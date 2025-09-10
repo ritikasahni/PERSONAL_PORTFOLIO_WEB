@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RITIKA - DEVELOPER - PORTFOLIO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(25, 25, 46);
+            color: white;
+            font-family: "Poppins", sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(7, 7, 96);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white
+        }
+
+        nav ul li a:hover {
+            color: rgb(133, 133, 233);
+            font-size: 1.04rem;
+        }
+
+        main hr {
+            border: 0;
+            background: rgb(133, 133, 233);
+            height: 1.2px;
+            margin: 40px 84px;
+        }
+
+        .left {
+            font-size: 2rem;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 140px 0;
+        }
+
+        .firstSection>div {
+            width: 40%;
+        }
+
+        .leftSection {
+
+            font-size: 3rem;
+            width: 90px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .leftSection .buttons {
+            padding: 23px;
+        }
+
+        .leftSection .btn {
+            padding: 12px;
+            background: rgb(26, 26, 95);
+            color: white;
+            border: 2px solid white;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .rightSection img {
+            width: 80%;
+            margin: 50px 0;
+            background-color: rgb(25, 25, 46);
+            ;
+        }
+
+        .pink {
+            color: rgb(128, 84, 169);
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        #element {
+            color: rgb(128, 84, 169);
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 141vh;
+        }
+
+        .secondSection h1 {
+            font-size: 1.9rem;
+        }
+
+        .secondSection .box {
+
+            background: white;
+            width: 72vw;
+            height: 2px;
+            margin: 56px 0;
+            display: flex;
+
+        }
+
+        .secondSection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 6vw;
+        }
+
+        .image-top {
+            width: 30px;
+            position: relative;
+            top: -32px;
+            left: -9px;
+        }
+
+        .vertical-title {
+            position: relative;
+            top: 75px;
+            width: 150px;
+            font-size: 18px;
+        }
+
+        .vertical-desc {
+            position: relative;
+            top: 86px;
+            color: gray;
+            width: 150px;
+            font-size: 9px;
+        }
+
+        footer {
+            background-color: rgb(57, 32, 81);
+            margin-top: 100px;
+
+        }
+
+        .footer {
+            padding: 23px 122px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer>div {
+            width: 123px;
+        }
+
+        @media screen and (max-width: 1400px) {
+
+
+            .box {
+                flex-direction: column;
+            }
+
+            .secondSection .vertical {
+
+                height: unset;
+            }
+
+            .vertical-title,
+            .vertical-desc {
+
+                left: 45px;
+
+            }
+
+            
+            nav {
+                flex-direction: column;
+            }
+
+            .firstSection {
+                flex-direction: column-reverse;
+            }
+
+            .leftSection {
+                width: 100% !important;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .rightSection {
+                width: 441px !important;
+                display: flex;
+                justify-content: center;
+            }
+
+            .rightSection img {
+                width: 45vw;
+                margin-top: 100px;
+                margin-bottom: 73px;
+                ;
+
+            }
+
+            .image-top {
+                top: 122px;
+            }
+
+            .secondSection {
+
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                height: 141x;
+
+               
+            }
+            .footer{
+                margin-top: 1300px;
+            }
+
+            body {
+                min-width: fit-content;
+                height: unset;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Ritika's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                <div>Hi, My Name is <span class="pink">RITIKA</span></div>
+                <div>
+                    and I am a developer</div>
+                <span id="element"></span>
+                <div class="buttons">
+                    <button class="btn">Download Resume</button>
+                    <button class="btn">Visit Github</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="developer.png" alt="">
+
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">what I have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="html.png" alt="">
+                    <div class="vertical-title">
+                        Web Developer
+                    </div>
+                    <div class="vertical-desc">
+                        As a passionate web developer, I bring a strong foundation in HTML, CSS, and JavaScript, along
+                        with a keen eye for detail and design. I am committed to creating responsive, user-friendly
+                        websites and continuously improving my skills to stay current with industry trends. Eager to
+                        collaborate and contribute to impactful projects, I am excited to embark on my web development
+                        journey and deliver high-quality web solutions.
+                    </div>
+
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="nodejs.png" alt="">
+                    <div class="vertical-title">
+                        Node.js Developer
+                    </div>
+                    <div class="vertical-desc">
+                        As a passionate Node.js developer, I bring a solid understanding of JavaScript and experience in
+                        building scalable and efficient server-side applications. I am dedicated to writing clean,
+                        maintainable code and continuously improving my skills in backend development. Eager to
+                        collaborate on innovative projects, I am excited to contribute to dynamic teams and deliver
+                        robust web solutions using Node.js.
+
+                    </div>
+
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="software.png" alt="">
+                    <div class="vertical-title">
+                        SOftware developer
+                    </div>
+                    <div class="vertical-desc">
+                        As a dedicated software developer, I bring a good foundation in programming languages and a
+                        passion for crafting efficient, high-quality code. I am committed to continuous learning and
+                        staying up-to-date with industry best practices. Eager to solve complex problems and contribute
+                        to innovative projects, I am excited to collaborate with dynamic teams and deliver impactful
+                        software solutions.
+
+                    </div>
+
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="machine.png" alt="">
+                    <div class="vertical-title">
+                        Machine Learning
+                    </div>
+                    <div class="vertical-desc">
+                        As an enthusiastic machine learning developer with a focus on Python, I bring a solid foundation
+                        in data analysis, model building, and algorithm implementation. I am dedicated to continuous
+                        learning and staying abreast of the latest advancements in machine learning. Eager to apply my
+                        skills to solve complex problems, I am excited to collaborate with innovative teams and
+                        contribute to impactful projects using Python-based machine learning techniques.
+
+                    </div>
+
+                </div>
+
+                <div class="vertical">
+                    <img class="image-top" src="pyhton.png" alt="">
+                    <div class="vertical-title">
+                        Python developer
+                    </div>
+                    <div class="vertical-desc">
+                        As a passionate Python developer, I bring a strong foundation in Python programming and a
+                        commitment to writing clean, efficient code. With experience in developing web applications,
+                        data analysis, and automation scripts, I am dedicated to continuous learning and staying current
+                        with industry trends. Eager to collaborate on innovative projects, I am excited to contribute to
+                        dynamic teams and deliver high-quality software solutions using Python.
+                    </div>
+                </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Ritika's developer portfolio</h3>
+            </div>
+          
+            <div class="footer-third">
+                <ul>
+                    <li><h1>CONTACT</h1></li>
+                    <br>
+                    <LI>india</LI>
+                    <li>+91 7906738214</li>
+                    <li>sahniritika281@gmail.com</li>
+                    <li>linkdin</li>
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul>
+                    <li><h1>SERVICES</h1></li>
+                    <br>
+                    <li>website design</li>
+                    <li>wordpress</li>
+                    <li>python</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['WEB DEVELOPER', 'SOFTWARE DEVELOPER', 'FRONT END DEVELOPER'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
